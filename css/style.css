@@ -1,0 +1,315 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+}
+
+/* Page Title */
+.page-title {
+  padding: 40px 20px 20px 20px;
+}
+
+.page-title h1 {
+  font-size: 3rem;
+  color: #00ffcc;
+  margin-bottom: 10px;
+}
+
+.page-title p {
+  font-size: 1.3rem;
+  color: #ccc;
+}
+
+/* Fullscreen Sections */
+.fullscreen-section {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.fullscreen-section.hidden {
+  display: none;
+}
+
+/* Main Logo */
+.main-logo {
+  width: 90%;
+  max-width: 700px;
+  height: auto;
+  margin-bottom: 30px;
+}
+
+/* Buttons */
+#enterBtn {
+  padding: 16px 32px;
+  border: none;
+  border-radius: 50px;
+  background: #00ffcc;
+  color: #000;
+  font-weight: bold;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#enterBtn:hover {
+  background: #fff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Video */
+#bgVideo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+/* Countdown */
+#countdown {
+  position: absolute;
+  bottom: 50px;
+  font-size: 1.5rem;
+  color: #fff;
+  text-shadow: 0 0 10px #00ffcc;
+}
+
+/* Trionda Ball Section */
+.ball-section {
+  padding: 60px 20px;
+}
+
+.ball-section h2 {
+  font-size: 2.5rem;
+  color: #00ffcc;
+  margin-bottom: 30px;
+}
+
+.ball-section p {
+  max-width: 750px;
+  margin: 0 auto 25px auto;
+  font-size: 1.15rem;
+  color: #ccc;
+  line-height: 1.7;
+}
+
+.match-ball {
+  max-width: 500px;
+  width: 90%;
+  height: auto;
+  margin-bottom: 30px;
+}
+/* Navigation Bar */
+.top-nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  background: rgba(0,0,0,0.85);
+  padding: 10px 0;
+  z-index: 100;
+  backdrop-filter: blur(5px);
+}
+
+.top-nav a {
+  color: #fff;
+  margin: 0 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.top-nav a:hover {
+  color: #00ffcc;
+}
+
+
+
+
+/* Tickets Page */
+.ticket-section {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  background: rgba(255,255,255,0.05);
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  color: #fff;
+  text-align: center;
+}
+
+.ticket-card {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.ticket-card select, 
+.ticket-card button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+
+#bookBtn {
+  background: #00ffcc;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#bookBtn:hover {
+  transform: scale(1.05);
+  background: #fff;
+}
+/* Matches Page */
+.matches-section {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.matches-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.match-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  position: relative;
+}
+
+.match-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #00ffcc;
+}
+
+.match-card h3 {
+  margin-bottom: 10px;
+  font-size: 1.2rem;
+  color: #00ffcc;
+}
+
+.match-card p {
+  margin: 5px 0;
+}
+
+.live-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: red;
+  color: #fff;
+  padding: 5px 10px;
+  border-radius: 50px;
+  font-weight: bold;
+  font-size: 0.9rem;
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.2); }
+}
+
+
+/* Winners Page */
+.winners-section {
+  max-width: 1000px;
+  margin: 50px auto;
+  padding: 0 20px;
+  color: #fff;
+  text-align: center;
+}
+
+.search-container {
+  margin: 20px 0;
+}
+
+.search-container input {
+  padding: 10px;
+  width: 100%;
+  max-width: 400px;
+  border-radius: 50px;
+  border: none;
+  font-size: 1rem;
+  outline: none;
+}
+
+.winners-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.winner-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(10px);
+  padding: 20px;
+  border-radius: 15px;
+  position: relative;
+  transition: transform 0.3s, box-shadow 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.winner-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 25px #ffd700;
+}
+
+/* Winner Image — bigger */
+.winner-card img.winner-image {
+  width: 100%;
+  max-width: 400px; /* increase from 300px → 400px */
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.winner-card h3 {
+  margin-bottom: 10px;
+  color: #ffd700;
+}
+
+.winner-card p {
+  margin: 5px 0;
+  text-align: center;
+}
+
+.trophy-icon {
+  width: 70px; /* slightly bigger */
+  height: 70px;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  animation: bounce 1s infinite alternate;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-10px); }
+}
